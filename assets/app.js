@@ -202,7 +202,7 @@ function nav(){
 }
 window.addEventListener('scroll',nav,{passive:true});
 nav();
-one('#paper').innerHTML='<h1>Юрий Ким</h1><h2>'+(profile?profile.name:SITE_TITLE)+'</h2><p>Москва · '+CONTACT.email+' · t.me/'+CONTACT.telegram+'</p><p>'+one('#lead').textContent+'</p><h3>Масштаб работы</h3><p>'+many('.stat').map(stat=>many('strong,span',stat).map(c=>c.textContent).join(' ')).join(' · ')+'</p><h3>Опыт работы</h3>'+[0,3,4].map(i=>'<b>'+CAREER[i][0]+' · '+CAREER[i][1]+'</b><p>'+CAREER[i][3]+'</p>').join('')+'<h3>Проекты</h3>'+(profile?profile.projects.slice(0,2).map(findCase):projects.slice(0,3)).map(p=>'<b>'+p.title+'</b><p>'+p.desc+'</p>').join('')+'<p>'+repo+'</p>';
+one('#paper').innerHTML='<h1>Юрий Ким</h1><h2>'+(profile?profile.name:SITE_TITLE)+'</h2><p>Москва · '+CONTACT.email+' · t.me/'+CONTACT.telegram+'</p><p>'+one('#lead').textContent+'</p><h3>Масштаб работы</h3><p>'+many('.stat').map(stat=>many('strong,span',stat).map(c=>c.textContent).join(' ')).join(' · ')+'</p><h3>Опыт работы</h3>'+[0,3,4].map(i=>'<b>'+CAREER[i][0]+' · '+CAREER[i][1]+'</b><p>'+CAREER[i][3]+'</p>').join('')+'<h3>Проекты</h3>'+(profile?profile.projects.slice(0,2).map(findCase):projects.slice(0,3)).map(p=>'<b>'+p.title+'</b><p>'+p.desc+'</p>').join('')+'<p>'+document.querySelector('link[rel=canonical]').href+'</p>';
 one('#print').onclick=()=>window.print();
 if(page==='cases'||page==='about'){
   const target=page==='cases'?'cases':'career';
