@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iuriikim93-svg.github.io/sitemap.xml

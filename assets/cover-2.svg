@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 384" fill="none" stroke-linejoin="round"><defs><linearGradient id="t" x2="1" y2="1"><stop stop-color="#456697"/><stop offset="1" stop-color="#203655"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#cfe7ff" opacity=".17" stroke-width=".8"/></pattern></defs><path d="M0 0h300v384H0z" fill="url(#t)"/><path d="M0 0h300v384H0z" fill="url(#grid)"/><g stroke="#cfe7ff" stroke-width="1.25">
+<path d="M-20 295L340 85" fill="none" stroke="#cfe7ff" opacity="0.26" stroke-width="0.9" />
+<path d="M-20 306L340 96" fill="none" stroke="#cfe7ff" opacity="0.26" stroke-width="0.9" />
+<path d="M-20 317L340 107" fill="none" stroke="#cfe7ff" opacity="0.26" stroke-width="0.9" />
+<path d="M-20 328L340 118" fill="none" stroke="#cfe7ff" opacity="0.26" stroke-width="0.9" />
+<path d="M-20 339L340 129" fill="none" stroke="#cfe7ff" opacity="0.26" stroke-width="0.9" />
+<path d="M-20 350L340 140" fill="none" stroke="#cfe7ff" opacity="0.26" stroke-width="0.9" />
+<path d="M-20 361L340 151" fill="none" stroke="#cfe7ff" opacity="0.26" stroke-width="0.9" />
+<path d="M-20 372L340 162" fill="none" stroke="#cfe7ff" opacity="0.26" stroke-width="0.9" />
+<path d="M38 132l117 44v139l-117 -44Z" fill="#203655" stroke="#cfe7ff" opacity="0.98" stroke-width="1.6" />
+<path d="M54 159l78 29.33" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="2.6" />
+<path d="M54 176l60 22.56" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="1.4" />
+<path d="M54 193l60 22.56" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="1.4" />
+<path d="M54 210l60 22.56" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="1.4" />
+<path d="M65 118l117 44v139l-117 -44Z" fill="#456697" stroke="#cfe7ff" opacity="0.98" stroke-width="1.6" />
+<path d="M81 145l78 29.33" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="2.6" />
+<path d="M81 162l60 22.56" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="1.4" />
+<path d="M81 179l60 22.56" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="1.4" />
+<path d="M81 196l60 22.56" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="1.4" />
+<path d="M92 104l117 44v139l-117 -44Z" fill="#84a4d5" stroke="#cfe7ff" opacity="0.98" stroke-width="1.6" />
+<path d="M108 131l78 29.33" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="2.6" />
+<path d="M108 148l60 22.56" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="1.4" />
+<path d="M108 165l60 22.56" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="1.4" />
+<path d="M108 182l60 22.56" fill="none" stroke="#cfe7ff" opacity="0.83" stroke-width="1.4" />
+<path d="M119 90l117 44v139l-117 -44Z" fill="#dce6f3" stroke="#cfe7ff" opacity="0.98" stroke-width="1.6" />
+<path d="M135 117l78 29.33" fill="none" stroke="#203655" opacity="0.83" stroke-width="2.6" />
+<path d="M135 134l60 22.56" fill="none" stroke="#203655" opacity="0.83" stroke-width="1.4" />
+<path d="M135 151l60 22.56" fill="none" stroke="#203655" opacity="0.83" stroke-width="1.4" />
+<path d="M135 168l60 22.56" fill="none" stroke="#203655" opacity="0.83" stroke-width="1.4" />
+<path d="M151 191l50 18.8v49L151 240Z" fill="#203655" stroke="#203655" opacity="1" stroke-width="1.2" />
+<path d="M161 217l12 16 24 -21" fill="none" stroke="#ecaa7f" opacity="1" stroke-width="5" />
+<path d="M37 118L130 70L250 115" fill="none" stroke="#ecaa7f" opacity="0.9" stroke-width="1.2" stroke-dasharray="4 4"/>
+</g><g fill="#cfe7ff" font-family="Arial,sans-serif"><text x="24" y="39" font-size="13" letter-spacing="2">КНИГА</text><text x="274" y="42" font-size="23" text-anchor="end">02</text><text x="24" y="357" font-size="15" letter-spacing="1">ЮРИЙ КИМ</text></g><path d="M240 347h30m-15 -15v30" stroke="#ecaa7f" stroke-width="1.5"/></svg>

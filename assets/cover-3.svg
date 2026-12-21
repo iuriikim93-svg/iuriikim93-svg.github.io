@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 384" fill="none" stroke-linejoin="round">
+<title>Два счёта на одного клиента</title>
+<defs>
+ <linearGradient id="t" x2="1" y2="1"><stop stop-color="#a95640"/><stop offset="1" stop-color="#542f3a"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#ffe0bf" opacity=".17" stroke-width=".8"/></pattern>
+ <g id="bill" stroke="#ffe6cb" stroke-width="1.6">
+  <path d="M0 0h80l21 21v117H0z" fill="#6c3740"/>
+  <path d="M80 0v21h21" fill="#da8562"/>
+  <path d="M16 22h39m-39 21h68m-68 13h68m-68 13h46m-46 17h68" opacity=".85"/>
+  <rect x="16" y="98" width="69" height="23" rx="3" fill="#efb283" stroke="none"/>
+ </g>
+</defs>
+<path d="M0 0h300v384H0z" fill="url(#t)"/>
+<path d="M0 0h300v384H0z" fill="url(#grid)"/>
+<g stroke="#ffd9bc">
+ <circle cx="150" cy="197" r="127" stroke-dasharray="3 7" opacity=".55"/>
+ <circle cx="150" cy="197" r="110" opacity=".33"/>
+ <path d="M150 80v38m-84 61H20m260 0h-46M150 299v20" opacity=".55"/>
+ <path d="M89 199v78h42m80-78v78h-42" stroke-width="2"/>
+ <g transform="translate(43 119) skewY(-14)"><use href="#bill"/><path d="M27 109h31" stroke="#70363a" stroke-width="5"/></g>
+ <g transform="translate(156 94) skewY(14)"><use href="#bill"/><path d="M27 109h47" stroke="#70363a" stroke-width="5"/></g>
+ <circle cx="150" cy="277" r="24" fill="#ffe2c2" stroke-width="1.5"/>
+ <circle cx="150" cy="270" r="6" fill="#763c3a" stroke="none"/>
+ <path d="M138 289c1-15 23-15 24 0Z" fill="#763c3a" stroke="none"/>
+</g>
+<g fill="#ffe6ce" font-family="Arial,sans-serif"><text x="24" y="39" font-size="13" letter-spacing="2">КНИГА</text><text x="274" y="42" font-size="23" text-anchor="end">03</text><text x="24" y="357" font-size="15" letter-spacing="1">ЮРИЙ КИМ</text></g>
+<path d="M240 347h30m-15 -15v30" stroke="#ffcba3" stroke-width="1.5"/></svg>
