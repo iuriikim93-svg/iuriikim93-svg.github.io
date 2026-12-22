@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 384" fill="none" stroke-linejoin="round">
-<title>Два счёта на одного клиента</title>
+<title>Два счёта одному клиенту. Как мы меняли правила в CRM</title>
 <defs>
  <linearGradient id="t" x2="1" y2="1"><stop stop-color="#a95640"/><stop offset="1" stop-color="#542f3a"/></linearGradient>
  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#ffe0bf" opacity=".17" stroke-width=".8"/></pattern>

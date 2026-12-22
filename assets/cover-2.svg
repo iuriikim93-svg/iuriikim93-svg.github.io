@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 384" fill="none" stroke-linejoin="round"><defs><linearGradient id="t" x2="1" y2="1"><stop stop-color="#456697"/><stop offset="1" stop-color="#203655"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#cfe7ff" opacity=".17" stroke-width=".8"/></pattern></defs><path d="M0 0h300v384H0z" fill="url(#t)"/><path d="M0 0h300v384H0z" fill="url(#grid)"/><g stroke="#cfe7ff" stroke-width="1.25">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 384" fill="none" stroke-linejoin="round">
+<title>ИИ в тендерах. Что я оставил за специалистом</title><defs><linearGradient id="t" x2="1" y2="1"><stop stop-color="#456697"/><stop offset="1" stop-color="#203655"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#cfe7ff" opacity=".17" stroke-width=".8"/></pattern></defs><path d="M0 0h300v384H0z" fill="url(#t)"/><path d="M0 0h300v384H0z" fill="url(#grid)"/><g stroke="#cfe7ff" stroke-width="1.25">
 <path d="M-20 295L340 85" fill="none" stroke="#cfe7ff" opacity="0.26" stroke-width="0.9" />
 <path d="M-20 306L340 96" fill="none" stroke="#cfe7ff" opacity="0.26" stroke-width="0.9" />
 <path d="M-20 317L340 107" fill="none" stroke="#cfe7ff" opacity="0.26" stroke-width="0.9" />
