@@ -1,9 +1,9 @@
 const BOOKS = {
   "service-center-repairs": 1,
-  "tender-workflow": 2,
-  "crm-ownership": 3,
   "support-strategy": 4,
   "support-automation": 5,
+  "tender-workflow": 2,
+  "crm-ownership": 3,
   "quality-review": 6,
   "service-metrics": 7,
   "inbound-routing": 8,

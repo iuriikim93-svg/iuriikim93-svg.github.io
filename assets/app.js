@@ -100,7 +100,7 @@ filters.innerHTML=[['all',{short:'Все кейсы'}],...tracks].map(([key,obj]
 function bookCard(p,i,selection){
   const focus=filter==='all' && p.id==='service-center-repairs';
   const url=readingURL(p);
-  const wide=filter==='all'?p.id==='support-strategy':(selection.length%3===1&&i===0);
+  const wide=filter==='all'?i===3:(selection.length%3===1&&i===0);
   const half=filter!=='all' && selection.length%3===2 && i<2;
   const mode=wide?' wide':half?' half':'';
   return '<article id="book-'+p.id+'" class="feature'+mode+(focus?' flagship':'')+'">'+
@@ -118,10 +118,9 @@ function renderCases(){
   books.classList.toggle('shelf',selection.length>=3);
   books.innerHTML=selection.map(bookCard).join('');
   one('#filter-note').textContent='Показано '+selection.length+' из '+projects.length;
-  const here=one('.impact');
-  many('a',here).forEach(a=>{
-    const chapter=a.hash;
-    a.href=readingURL(findCase('support-strategy'))+chapter;
+  many('.hero a[href*="books/"], .impact a[href*="books/"], .decisions a[href*="books/"]').forEach(a=>{
+    const key=a.getAttribute('href').split('books/')[1].split('/')[0];
+    a.href=readingURL(findCase(key))+a.hash;
   });
 }
 renderCases();
@@ -150,10 +149,6 @@ tablist.onkeydown=e=>{
 showSkill(profile?page:'operations');
 one('#steps').innerHTML=CAREER.map(([period,label,description,note,id],i)=>
   '<details'+(!i?' open':'')+'><summary><span class="when">'+period+'</span><span><b>'+label+'</b><small>'+description+'</small></span>'+ico('plus')+'</summary><div class="job"><p>'+note+'</p>'+(id?'<button class="quiet" data-case="'+id+'">Пример работы '+ico('arrow')+'</button>':'')+'</div></details>').join('');
-for(const a of many('.decisions a[href*="books/"]')){
-  const key=a.getAttribute('href').split('books/')[1].split('/')[0];
-  a.href=readingURL(findCase(key))+a.hash;
-}
 const burger=one('#hamburger'),menu=one('#menu');
 function setMenu(open){
   burger.setAttribute('aria-expanded',String(open));menu.classList.toggle('open',open);
